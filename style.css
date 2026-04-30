@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  color: white;
+  background: url('images/avengers_2012___logo__trailer__by_wesleyvianen_dfv18lq-fullview.png') no-repeat center center fixed;
+  background-size: cover;
+  padding: 20px;
+  line-height: 1.6;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 30, 0.7);
+  z-index: -1;
+}
+
+/* Menu */
+#menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background: rgba(25, 25, 112, 0.85);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  margin-bottom: 40px;
+}
+
+#menu a {
+  color: gold;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  position: relative;
+  padding: 10px 20px;
+  transition: color 0.3s ease;
+}
+
+#menu a:hover {
+  color: crimson;
+}
+
+#menu a::after {
+  content: '';
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  width: 24px;
+  height: 24px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-50%) scale(0.5);
+  opacity: 0;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+
+
+#menu a:hover::after {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+}
+
+/* Hero Section */
+#home {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#home h2 {
+  font-size: 3rem;
+  color: gold;
+  text-shadow: 2px 2px 6px #000;
+  margin-bottom: 10px;
+}
+
+.intro {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(0,0,0,0.5);
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+
+/* Gallery */
+.gallery {
+  text-align: center;
+  margin: 40px 0;
+}
+.gallery h4 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: crimson;
+}
+.gallery img {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 12px;
+  margin: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* About */
+#about {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#about h4 {
+  font-size: 1.8rem;
+  color: crimson;
+  margin-bottom: 10px;
+}
+
+#about p {
+  font-size: 1rem;
+}
+
